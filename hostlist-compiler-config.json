@@ -25,6 +25,16 @@
       ]
     },
     {
+      "name": "AdGuard Other Annoyances",
+      "source": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/AnnoyancesFilter/Other/sections/annoyances.txt",
+      "type": "adblock",
+      "transformations": [
+        "RemoveComments",
+        "Compress",
+        "Validate"
+      ]
+    },
+    {
       "name": "AdAway Default Blocklist",
       "source": "https://adaway.org/hosts.txt",
       "type": "hosts",
@@ -74,28 +84,8 @@
       ]
     },
     {
-      "name": "IDN: ABPindo",
-      "source": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt",
-      "type": "adblock",
-      "transformations": [
-        "RemoveComments",
-        "Compress",
-        "Validate"
-      ]
-    },
-    {
-      "name": "KOR: YousList",
-      "source": "https://raw.githubusercontent.com/yous/YousList/master/hosts.txt",
-      "type": "hosts",
-      "transformations": [
-        "RemoveComments",
-        "Compress",
-        "Validate"
-      ]
-    },
-    {
-      "name": "NOR: Dandelion Sprouts nordiske filtre",
-      "source": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/NorwegianExperimentalList%20alternate%20versions/NordicFiltersAdGuardHome.txt",
+      "name": "Fanboy's Annoyance List",
+      "source": "https://secure.fanboy.co.nz/fanboy-annoyance.txt",
       "type": "adblock",
       "transformations": [
         "RemoveComments",
@@ -114,19 +104,9 @@
       ]
     },
     {
-      "name": "POL: Polish filters for Pi hole",
-      "source": "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/hostfile.txt",
-      "type": "hosts",
-      "transformations": [
-        "RemoveComments",
-        "Compress",
-        "Validate"
-      ]
-    },
-    {
-      "name": "SWE: Frellwit's Swedish Hosts File",
-      "source": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Hosts-File.txt",
-      "type": "hosts",
+      "name": "CHN: AdRules DNS List",
+      "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt",
+      "type": "adblock",
       "transformations": [
         "RemoveComments",
         "Compress",
@@ -144,28 +124,8 @@
       ]
     },
     {
-      "name": "NLD: Easylist",
-      "source": "https://easylist-downloads.adblockplus.org/easylistdutch.txt",
-      "type": "adblock",
-      "transformations": [
-        "RemoveComments",
-        "Compress",
-        "Validate"
-      ]
-    },
-    {
-      "name": "IRN: Unwanted Iranian domains",
-      "source": "https://raw.githubusercontent.com/DRSDavidSoft/additional-hosts/master/domains/blacklist/unwanted-iranian.txt",
-      "type": "adblock",
-      "transformations": [
-        "RemoveComments",
-        "Compress",
-        "Validate"
-      ]
-    },
-    {
-      "name": "MKD: Macedonian Pi-hole Blocklist",
-      "source": "https://raw.githubusercontent.com/cchevy/macedonian-pi-hole-blocklist/master/hosts.txt",
+      "name": "JPN: AdGuard Japanese",
+      "source": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_7_Japanese/filter.txt",
       "type": "adblock",
       "transformations": [
         "RemoveComments",
@@ -296,16 +256,6 @@
     {
       "name": "Lightswitch05 - Tracking Aggressive",
       "source": "https://www.github.developerdan.com/hosts/lists/tracking-aggressive-extended.txt",
-      "type": "hosts",
-      "transformations": [
-        "RemoveComments",
-        "Compress",
-        "Validate"
-      ]
-    },
-    {
-      "name": "PolishFiltersTeam - KADhosts",
-      "source": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "type": "hosts",
       "transformations": [
         "RemoveComments",
@@ -634,6 +584,16 @@
       ]
     },
     {
+      "name": "Easylist",
+      "source": "https://easylist.to/easylist/easylist.txt",
+      "type": "adblock",
+      "transformations": [
+        "RemoveComments",
+        "Compress",
+        "Validate"
+      ]
+    },
+    {
       "name": "Easylist Cookie List",
       "source": "https://secure.fanboy.co.nz/fanboy-cookiemonster.txt",
       "type": "adblock",
@@ -852,11 +812,10 @@
         "Compress",
         "Validate"
       ]
-    }
-    ,
+    },
     {
-      "name": "FR: French filters RedFlagDomains",
-      "source": "https://dl.red.flag.domains/red.flag.domains.txt",
+      "name": "HaGeZi's Threat Intelligence Feeds DNS Blocklist",
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.txt",
       "type": "adblock",
       "transformations": [
         "RemoveComments",
